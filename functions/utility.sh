@@ -34,7 +34,7 @@ function cleanup-files-by-ext {
       fi
 
       mkdir -p "${ext}"
-      mv "$filename" "${ext}/"
+      mv -n "$filename" "${ext}/"
     fi
   done
 }
