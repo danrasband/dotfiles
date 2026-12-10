@@ -30,9 +30,6 @@ function tf-plan() {
     "prod") tf_env_name="prd"; profile="iot-prod" ;;
   esac
 
-  # Ensure repo is initialized for proper environment first.
-  ! tf-init "$1" && return 1;
-
   AWS_PROFILE="${profile}" terraform plan \
     -var-file="./apply-tfvars/${tf_env_name}.tfvars" \
     -out tfplan
