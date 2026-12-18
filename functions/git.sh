@@ -246,6 +246,9 @@ function open-repo {
       "ci")
         suffix="settings/ci_cd#js-cicd-variables-settings"
         ;;
+      "t")
+        suffix="tags"
+        ;;
     esac
     suffix="-/$suffix";
     repo="${repo}/${suffix}"
